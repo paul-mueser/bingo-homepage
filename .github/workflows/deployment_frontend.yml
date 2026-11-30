@@ -6,6 +6,11 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'api/**'
+      - '*.md'
+      - '.github/**'
+      - '.gitignore'
 
 jobs:
   deploy:
