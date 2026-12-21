@@ -30,7 +30,7 @@
     "vuetify": "^4.4.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "sass": "^1.109.0"
   }
 }
